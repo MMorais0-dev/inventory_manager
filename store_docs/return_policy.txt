@@ -1,0 +1,11 @@
+SAMPLE STORE RETURN POLICY (demo data for this project)
+
+Most items can be returned within 90 days of purchase with a receipt.
+
+Power tools (drills, saws, sanders, nail guns) must be returned within 30 days of purchase.
+
+Customers without a receipt receive store credit instead of a refund. A valid photo ID is required for returns without a receipt.
+
+Opened paint that was custom tinted cannot be returned unless it is defective.
+
+Any exception to this policy must be approved by a store manager.
